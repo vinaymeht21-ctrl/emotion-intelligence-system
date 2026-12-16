@@ -1,0 +1,6 @@
+# Dependencies for the Streamlit app (and Streamlit Community Cloud).
+# The notebook needs a few extra packages — see requirements-notebook.txt.
+streamlit>=1.40,<2.0
+tensorflow-cpu==2.22.0
+numpy>=1.26,<3
+pandas>=2.1,<4

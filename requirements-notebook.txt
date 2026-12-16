@@ -1,0 +1,7 @@
+# Everything needed to open and re-run Emotion_Intelligence_System.ipynb.
+-r requirements.txt
+jupyter
+datasets>=3.0
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
